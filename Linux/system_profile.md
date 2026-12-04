@@ -2,13 +2,13 @@
 
 | Component | Specification |
 |-----------|---------------|
-| CPU Model | (your value) |
-| CPU Cores | (your value) |
-| Total RAM | (your value) |
-| Available RAM | (your value) |
-| Primary Storage | (size, SSD/HDD) |
-| Operating System | (Ubuntu version) |
-| Kernel Version | (your value) |
+| CPU Model | (Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz ) |
+| CPU Cores | (4 physical cores (8 logical processors)) |
+| Total RAM | (8GB) |
+| Available RAM | (6GB) |
+| Primary Storage | (512GB, SSD/HDD) |
+| Operating System | ( Ubuntu 22.04.5 LTS) |
+| Kernel Version | ( 5.15.167.4-microsoft-standard-WSL2 ) |
 
 ## Binary Number Representation
 
