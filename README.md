@@ -10,4 +10,4 @@ Beginner Developer Ecosystem Portfolio by Harsh Tanwar (B.Tech CSE AI & ML, K.R.
 
 ## Links
 - GitHub: https://github.com/harshtanwar-max
-- LinkedIn: (paste your LinkedIn profile URL)
+- LinkedIn: (https://www.linkedin.com/in/harsh-tanwar-5b1644322?utm_source=share_via&utm_content=profile&utm_medium=member_android)
