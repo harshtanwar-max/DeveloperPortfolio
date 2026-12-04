@@ -10,8 +10,7 @@
 - Goal: build a small project using a database
 
 ## Semester 3 onwards: Specialisation: (choose one: Full-Stack / Data Science / Cybersecurity / DevOps)
-- Why you chose it (1-2 sentences)
-- Topics: (e.g. frameworks, tools, projects)
+-Build and deploy a full-stack CRUD web application with user authentication and a relational database backend.
 
 ## Certification before end of Semester 2
 - (e.g. Google IT Automation with Python / Linux Essentials / Microsoft Azure Fundamentals AZ-900)
