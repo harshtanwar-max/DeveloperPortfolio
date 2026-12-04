@@ -5,7 +5,7 @@
 # Author: Harsh Tanwar
 
 echo "=============================================="
-echo "Name: Harsh Tanwar | Roll No: <2601730139> | Date: $(4-12-2026)"
+echo "Name: Harsh Tanwar | Roll No: <2601730139> | Date: $(date +%d-%m-%Y)"
 echo "=============================================="
 
 echo ""
