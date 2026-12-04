@@ -1,0 +1,64 @@
+total 116
+drwxr-x--- 13 harsh_2008 harsh_2008 4096 Dec  4 12:10 .
+drwxr-xr-x  3 root       root       4096 Oct  9 08:33 ..
+-rw-------  1 harsh_2008 harsh_2008 7409 Dec  4 11:47 .bash_history
+-rw-r--r--  1 harsh_2008 harsh_2008  220 Oct  9 08:33 .bash_logout
+-rw-r--r--  1 harsh_2008 harsh_2008 3771 Oct  9 08:33 .bashrc
+drwxr-x---  4 harsh_2008 harsh_2008 4096 Oct  9 08:34 .cache
+drwxr-x---  4 harsh_2008 harsh_2008 4096 Oct 30 12:28 .config
+-rw-r--r--  1 harsh_2008 harsh_2008   63 Dec  4 12:10 .gitconfig
+drwxr-xr-x  2 harsh_2008 harsh_2008 4096 Oct 23 07:23 .landscape
+-rw-------  1 harsh_2008 harsh_2008   20 Oct  9 08:35 .lesshst
+drwx------  3 harsh_2008 harsh_2008 4096 Oct 30 08:11 .local
+-rw-rw-r--  1 harsh_2008 harsh_2008    0 Dec  4 07:11 .motd_shown
+-rw-r--r--  1 harsh_2008 harsh_2008  807 Oct  9 08:33 .profile
+drwxr-xr-x  8 harsh_2008 harsh_2008 4096 Dec  4 12:10 DeveloperPortfolio
+drwxr-xr-x  9 harsh_2008 harsh_2008 4096 Dec  4 07:12 DeveloperPortfolio_old
+drwxr-xr-x  7 harsh_2008 harsh_2008 4096 Oct 30 08:45 Downloads
+drwxr-xr-x  2 harsh_2008 harsh_2008 4096 Dec  3 13:14 backup_20261203_131447
+-rw-r--r--  1 harsh_2008 harsh_2008  553 Oct 30 12:39 buggy_script.sh
+drwxr-xr-x  3 harsh_2008 harsh_2008 4096 Nov 21 11:27 cse103-lab-LAB3
+drwxr-xr-x  2 harsh_2008 harsh_2008 4096 Oct 30 08:34 cse103_backups
+drwxr-xr-x  3 harsh_2008 harsh_2008 4096 Oct 26 05:43 cse103_lab
+-rwxr-xr-x  1 harsh_2008 harsh_2008  316 Oct 30 12:44 defensive_script.sh
+-rwxr-xr-x  1 harsh_2008 harsh_2008  386 Oct 30 12:42 fixed_script.sh
+-rwxr-xr-x  1 harsh_2008 harsh_2008  457 Oct 30 08:19 script2_loops.sh
+-rwxr-xr-x  1 harsh_2008 harsh_2008  512 Oct 30 08:28 script3_functions.sh
+-rwxr-xr-x  1 harsh_2008 harsh_2008  570 Oct 30 08:44 script5_organizer.sh
+-rwxr-xr-x  1 harsh_2008 harsh_2008  704 Oct 30 08:47 script6_sysreport.sh
+-rw-r--r--  1 harsh_2008 harsh_2008  104 Oct 30 12:47 students.txt
+-rw-r--r--  1 harsh_2008 harsh_2008 1691 Oct 30 08:48 system_report.txt
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.4  0.1  24160 15372 ?        Ss   12:04   0:02 /sbin/init
+root           2  0.0  0.0   3820  2528 hvc0     Sl+  12:04   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   12:04   0:00 init-watcher
+root           8  0.0  0.0   3820  2296 hvc0     Sl+  12:04   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          54  0.0  0.2  50672 18136 ?        S<s  12:04   0:00 /usr/lib/systemd/systemd-journald
+systemd+      74  0.0  0.1  22416 14492 ?        Ss   12:04   0:00 /usr/lib/systemd/systemd-resolved
+root          97  0.1  0.1  34784 12048 ?        Ss   12:04   0:00 /usr/lib/systemd/systemd-udevd
+root         135  0.0  0.0   2888  1948 ?        Ss   12:04   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         140  0.0  0.0   4472  3144 ?        Ss   12:04   0:00 /usr/sbin/cron -f -P
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         134G  121G   13G  91% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.9G   36K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  3.4M  3.9G   1% /init
+none            3.9G  516K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   80K  3.9G   1% /mnt/wslg/doc
+C:\             134G  121G   13G  91% /mnt/c
+D:\             342G   52G  291G  15% /mnt/d
+tmpfs           3.9G     0  3.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           787M   12K  787M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       486Mi       7.2Gi       4.1Mi       143Mi       7.2Gi
+Swap:          2.0Gi          0B       2.0Gi
